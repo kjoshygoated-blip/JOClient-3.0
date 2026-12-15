@@ -1,0 +1,19 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "com.joclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PressableWidgetMixin",
+    "SliderWidgetMixin",
+    "CheckboxWidgetMixin",
+    "EntryListWidgetMixin",
+    "ScreenMixin",
+    "RotatingCubeMapRendererMixin",
+    "InGameHudMixin",
+    "MinecraftClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

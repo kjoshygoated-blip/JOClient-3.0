@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "joclient",
+  "version": "${version}",
+  "name": "JOClient",
+  "description": "A themed Minecraft client experience: custom menus, HUD and settings.",
+  "authors": ["JO"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.joclient.JOClient"] },
+  "mixins": ["joclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
